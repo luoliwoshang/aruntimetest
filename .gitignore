@@ -1,0 +1,5 @@
+*.json
+*.md
+models.json.example
+debug*.txt
+report.csv
